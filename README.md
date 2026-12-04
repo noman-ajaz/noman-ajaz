@@ -138,17 +138,35 @@ interactive and immersive digital experiences.
 
 </div>
 
-
-
 ---
 
 ## 🌐 Connect With Me
 
 <div align="center">
 
-<a href="https://github.com/noman-ajaz">
-<img src="https://img.shields.io/badge/GITHUB-NOMAN_AIJAZ-27272a?style=for-the-badge&logo=github&logoColor=white"/>
+<a href="https://www.linkedin.com/in/noman-ajaz-a203492bb">
+<img src="https://img.shields.io/badge/LINKEDIN-27272a?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
+
+<a href="https://github.com/noman-ajaz">
+<img src="https://img.shields.io/badge/GITHUB-27272a?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="mailto:nomanaijaz671@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL-71717a?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://noman-ajaz.github.io/noman-portfolio/">
+<img src="https://img.shields.io/badge/PORTFOLIO-71717a?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=D4D4D8&center=true&vCenter=true&width=650&lines=Let's+Connect.;Let's+Collaborate.;Let's+Build+Something+Extraordinary."/>
+
+<br/>
+
+**Open to Collaboration & Development Opportunities**
 
 </div>
 
