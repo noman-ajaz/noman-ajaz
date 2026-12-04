@@ -1,16 +1,141 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**noman-ajaz/noman-ajaz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09090b,35:27272a,70:71717a,100:d4d4d8&height=260&section=header&text=NOMAN%20AIJAZ&fontSize=55&fontColor=FFFFFF&animation=twinkling&fontAlignY=38&desc=FULL-STACK%20DEVELOPER%20%7C%20CREATIVE%20TECHNOLOGIST&descAlignY=58&descSize=15"/>
 
-Here are some ideas to get you started:
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=2500&pause=800&color=D4D4D8&center=true&vCenter=true&repeat=true&width=750&height=65&lines=Full-Stack+Developer;Creative+Technologist;3D+Web+Developer;UI%2FUX+Designer;AI+%26+Prompt+Engineering;Engineering+Digital+Experiences;Building+Beyond+Boundaries"/>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=noman-ajaz&label=PROFILE+VIEWS&color=71717a&style=for-the-badge"/>
+
+<img src="https://img.shields.io/badge/STATUS-BUILDING-71717a?style=for-the-badge&labelColor=18181b"/>
+
+</div>
+
+---
+
+## 👨‍💻 About Me
+
+I'm a Full-Stack Developer and Creative Technologist
+from Pakistan, passionate about building modern,
+interactive and immersive digital experiences.
+
+- 💻 Full-Stack Web Development
+- 🌐 Interactive 3D Web Experiences
+- 🎨 UI/UX Design
+- 🤖 AI-Assisted Development
+- 🚀 Building Creative Digital Solutions
+- 📚 Always Learning New Technologies
+
+> Building Beyond Boundaries.
+
+---
+
+## ⚡ Technical Arsenal
+
+### Frontend Development
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,tailwind,react&theme=dark"/>
+</p>
+
+### Backend & Database
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=php,laravel,python,mysql&theme=dark"/>
+</p>
+
+### Programming Languages
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=c,cpp,python,js,php&theme=dark"/>
+</p>
+
+### 3D & Creative Development
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=threejs,figma&theme=dark"/>
+</p>
+
+![WebGL](https://img.shields.io/badge/WebGL-27272a?style=for-the-badge&logo=webgl&logoColor=white)
+
+![UI/UX](https://img.shields.io/badge/UI%2FUX_DESIGN-71717a?style=for-the-badge&logo=figma&logoColor=white)
+
+![Responsive Design](https://img.shields.io/badge/RESPONSIVE_DESIGN-27272a?style=for-the-badge)
+
+### CMS & Developer Tools
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=wordpress,git,github,vscode&theme=dark"/>
+</p>
+
+### Artificial Intelligence
+
+![Prompt Engineering](https://img.shields.io/badge/PROMPT_ENGINEERING-27272a?style=for-the-badge)
+
+![AI Development](https://img.shields.io/badge/AI_ASSISTED_DEVELOPMENT-71717a?style=for-the-badge)
+
+---
+
+## 🚀 Featured Projects
+
+| Project | Description |
+|---------|-------------|
+| **NEXOVERS** | Interactive 3D virtual world project |
+| **Blessed Home** | Web development project |
+| **MediCare** | Healthcare frontend website |
+| **Creative Web Experiences** | Interactive and animated websites |
+
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=noman-ajaz&show_icons=true&hide_border=true&bg_color=09090b&title_color=d4d4d8&icon_color=a1a1aa&text_color=e4e4e7&border_radius=12"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=noman-ajaz&layout=compact&hide_border=true&bg_color=09090b&title_color=d4d4d8&text_color=e4e4e7&border_radius=12"/>
+
+<br/><br/>
+
+<img width="80%" src="https://streak-stats.demolab.com?user=noman-ajaz&theme=dark&hide_border=true&background=09090B&ring=A1A1AA&fire=FFFFFF&currStreakLabel=D4D4D8&border_radius=12"/>
+
+</div>
+
+---
+
+## 📈 Contribution Activity
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=noman-ajaz&bg_color=09090b&color=d4d4d8&line=a1a1aa&point=ffffff&area=true&area_color=71717a&hide_border=true&radius=12"/>
+
+</div>
+
+---
+
+## 🌐 Connect With Me
+
+<div align="center">
+
+<a href="https://github.com/noman-ajaz">
+<img src="https://img.shields.io/badge/GITHUB-NOMAN_AIJAZ-27272a?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=3000&pause=1000&color=D4D4D8&center=true&vCenter=true&width=700&lines=CODE.+CREATE.+INNOVATE.;Building+Beyond+Boundaries.;Turning+Ideas+Into+Reality."/>
+
+<br/>
+
+**DESIGNED WITH PURPOSE. DEVELOPED WITH PASSION.**
+
+<br/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09090b,35:27272a,70:71717a,100:d4d4d8&height=150&section=footer"/>
+
+</div>
