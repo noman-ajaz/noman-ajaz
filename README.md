@@ -92,9 +92,19 @@ interactive and immersive digital experiences.
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=noman-ajaz&show_icons=true&hide_border=true&bg_color=09090b&title_color=d4d4d8&icon_color=a1a1aa&text_color=e4e4e7&border_radius=12"/>
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=noman-ajaz&theme=github_dark"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=noman-ajaz&layout=compact&hide_border=true&bg_color=09090b&title_color=d4d4d8&text_color=e4e4e7&border_radius=12"/>
+<br/>
+
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=noman-ajaz&theme=github_dark"/>
+
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=noman-ajaz&theme=github_dark"/>
+
+<br/>
+
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=noman-ajaz&theme=github_dark"/>
+
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=noman-ajaz&theme=github_dark&utcOffset=5"/>
 
 <br/><br/>
 
@@ -103,14 +113,6 @@ interactive and immersive digital experiences.
 </div>
 
 ---
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=noman-ajaz&bg_color=09090b&color=d4d4d8&line=a1a1aa&point=ffffff&area=true&area_color=71717a&hide_border=true&radius=12"/>
-
-</div>
 
 ---
 
