@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09090b,35:27272a,70:71717a,100:d4d4d8&height=260&section=header&text=NOMAN%20AIJAZ&fontSize=55&fontColor=FFFFFF&animation=twinkling&fontAlignY=38&desc=FULL-STACK%20DEVELOPER%20%7C%20CREATIVE%20TECHNOLOGIST&descAlignY=58&descSize=15"/>
+<img width="100%" src="https://raw.githubusercontent.com/noman-ajaz/noman-ajaz/main/assets/titanium-banner.svg" alt="Noman Aijaz - Titanium Developer"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=2500&pause=800&color=D4D4D8&center=true&vCenter=true&repeat=true&width=750&height=65&lines=Full-Stack+Developer;Creative+Technologist;3D+Web+Developer;UI%2FUX+Designer;AI+%26+Prompt+Engineering;Engineering+Digital+Experiences;Building+Beyond+Boundaries"/>
 
