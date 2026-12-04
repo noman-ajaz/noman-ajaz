@@ -79,12 +79,34 @@ interactive and immersive digital experiences.
 
 ## 🚀 Featured Projects
 
-| Project | Description |
-|---------|-------------|
-| **NEXOVERS** | Interactive 3D virtual world project |
-| **Blessed Home** | Web development project |
-| **MediCare** | Healthcare frontend website |
-| **Creative Web Experiences** | Interactive and animated websites |
+### Khizar Enterprise
+
+<a href="https://khizarinterprice.freedev.app/index.php?i=3">
+<img src="https://img.shields.io/badge/KHIZAR_ENTERPRISE-LIVE_WEBSITE-71717a?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
+
+Live web development project hosted on InfinityFree.
+
+---
+
+### NR NEXA
+
+<a href="https://nrnexa.infinityfree.io/">
+<img src="https://img.shields.io/badge/NR_NEXA-LIVE_WEBSITE-71717a?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
+
+Live web development project hosted on InfinityFree.
+
+---
+
+### Personal Developer Portfolio
+
+<a href="https://noman-ajaz.github.io/noman-portfolio/">
+<img src="https://img.shields.io/badge/DEVELOPER_PORTFOLIO-VIEW_LIVE-71717a?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+Personal portfolio showcasing my development
+skills and creative projects.
 
 ---
 
